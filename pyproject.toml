@@ -59,7 +59,7 @@ Homepage = "https://github.com/la-niche/nonos"
 [dependency-groups]
 test = [
     "cogapp>=3.3.0",
-    "pytest-mpl>=0.15.1",
+    "pytest-mpl>=0.18.0",
     "pytest>=9.0.0",
 ]
 covcheck = [
@@ -175,15 +175,9 @@ no-build-package = [
     "contourpy",
     # "kiwisolver",  # https://github.com/la-niche/nonos/issues/761
     "scipy",
-
-    # all of the following are from pytest-mpl (directly or not)
-    # these constraints should (mostly) become obsolete with https://github.com/matplotlib/pytest-mpl/pull/252
-    # "markupsafe",  # https://github.com/la-niche/nonos/issues/761
 ]
 
 constraint-dependencies = [
-    # https://github.com/matplotlib/pytest-mpl/pull/252
-    "jinja2>=2.10.2",
     # via matplotlib 3.7
     "pyparsing>=2.4.0",
     "fonttools>=4.24.2",

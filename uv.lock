@@ -18,7 +18,6 @@ members = [
 ]
 constraints = [
     { name = "fonttools", specifier = ">=4.24.2" },
-    { name = "jinja2", specifier = ">=2.10.2" },
     { name = "kiwisolver", specifier = ">=1.4.4" },
     { name = "pyparsing", specifier = ">=2.4.0" },
 ]
@@ -1395,7 +1394,7 @@ covcheck = [
     { name = "coverage", specifier = ">=7.10.0" },
     { name = "numexpr", specifier = ">=2.10.2" },
     { name = "pytest", specifier = ">=9.0.0" },
-    { name = "pytest-mpl", specifier = ">=0.15.1" },
+    { name = "pytest-mpl", specifier = ">=0.18.0" },
 ]
 docs = [
     { name = "mkdocs", specifier = ">=1.6.1" },
@@ -1407,7 +1406,7 @@ docs = [
 test = [
     { name = "cogapp", specifier = ">=3.3.0" },
     { name = "pytest", specifier = ">=9.0.0" },
-    { name = "pytest-mpl", specifier = ">=0.15.1" },
+    { name = "pytest-mpl", specifier = ">=0.18.0" },
 ]
 typecheck = [
     { name = "mypy", specifier = ">=1.13.0" },
