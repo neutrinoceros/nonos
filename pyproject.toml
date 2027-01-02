@@ -189,6 +189,7 @@ constraint-dependencies = [
     "fonttools>=4.24.2",
     "kiwisolver>=1.4.4",
 ]
+exclude-newer = "P7D"
 
 [tool.uv.workspace]
 members = [
