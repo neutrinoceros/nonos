@@ -168,12 +168,12 @@ exclude_also = [
 
 [tool.uv]
 no-build-package = [
-    # "librt",  # https://github.com/la-niche/nonos/issues/761
+    "librt",
     "numpy",
     "matplotlib",
     "pillow",
     "contourpy",
-    # "kiwisolver",  # https://github.com/la-niche/nonos/issues/761
+    "kiwisolver",
     "scipy",
 ]
 
