@@ -170,6 +170,7 @@ exclude_also = [
 no-build-package = [
     "librt",
     "numpy",
+    "markupsafe",
     "matplotlib",
     "pillow",
     "contourpy",
